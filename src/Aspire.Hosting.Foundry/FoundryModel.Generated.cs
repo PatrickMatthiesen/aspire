@@ -3205,12 +3205,6 @@ public partial class FoundryModel
         public static readonly FoundryModel Gpt5 = new() { Name = "gpt-5", Version = "2025-08-07", Format = "OpenAI" };
 
         /// <summary>
-        /// gpt-5-chat (preview) is an advanced, natural, multimodal, and context-aware conversations for enterprise applications.
-        /// </summary>
-        [AspireValue("FoundryModels")]
-        public static readonly FoundryModel Gpt5Chat = new() { Name = "gpt-5-chat", Version = "2025-10-03", Format = "OpenAI" };
-
-        /// <summary>
         /// gpt-5-codex is designed for steerability, front end development, and interactivity.
         /// </summary>
         [AspireValue("FoundryModels")]
@@ -3313,7 +3307,7 @@ public partial class FoundryModel
         public static readonly FoundryModel Gpt54Nano = new() { Name = "gpt-5.4-nano", Version = "2026-03-17", Format = "OpenAI" };
 
         /// <summary>
-        /// GPT‑5.4-Pro is OpenAI’s most capable frontier model, built to deliver faster, more reliable results for complex professional work.
+        /// GPT‑5.4-Pro is OpenAI's most capable frontier model, built to deliver faster, more reliable results for complex professional work.
         /// </summary>
         [AspireValue("FoundryModels")]
         public static readonly FoundryModel Gpt54Pro = new() { Name = "gpt-5.4-pro", Version = "2026-03-05", Format = "OpenAI" };
